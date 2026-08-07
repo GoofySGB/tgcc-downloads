@@ -12,6 +12,26 @@ The same Olympus TG-6 dive photo before and after TGCC correction:
 |:---:|:---:|
 | ![Original underwater photo with blue-green color cast](media/before.jpg) | ![TGCC-corrected underwater photo with restored color and contrast](media/after.jpg) |
 
+## Corrected JPEG metadata sample
+
+TGCC preserves the original camera and exposure details and can add the optional
+iNaturalist identification to EXIF/IPTC fields used by MacDive and other photo
+managers. This is a sample from the corrected photo shown above:
+
+| Metadata field | Stored value |
+|---|---|
+| Camera make | OLYMPUS CORPORATION |
+| Camera model | TG-6 |
+| Original capture time | 2026-07-24 07:52:14 |
+| Exposure | 1/100 sec at f/4.5 |
+| ISO | 640 |
+| Focal length | 9.0 mm |
+| White balance | Manual |
+| Image description / caption | Caribbean Spiny Lobster (`Panulirus argus`) |
+| Keywords | Caribbean Spiny Lobster; `Panulirus argus` |
+
+Precise GPS coordinates are intentionally not displayed on this public page.
+
 ## Download
 
 Download the newest version from the
