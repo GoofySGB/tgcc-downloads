@@ -21,6 +21,14 @@ files are never modified. Photos remain on the computer unless optional
 iNaturalist species identification is enabled, in which case a reduced JPEG
 preview is sent to iNaturalist.
 
+## iNaturalist account
+
+An iNaturalist account is required only if you enable the optional marine-species
+identification feature. Photo color correction works without an account.
+
+[Create a free iNaturalist account](https://www.inaturalist.org/signup), then use
+the app's **Get New Token** button to obtain the token needed for identification.
+
 ## Verify a download
 
 SHA-256 checksums are included in each release as `SHA256SUMS.txt`.
