@@ -4,6 +4,14 @@ Official downloads for TG-6 Dive Photo Corrector (TGCC), a focused batch color
 corrector for Olympus TG-6 `.ORF` underwater photographs taken with the camera's
 dive presets.
 
+## Before and after
+
+The same Olympus TG-6 dive photo before and after TGCC correction:
+
+| Before — original ORF rendering | After — TGCC corrected JPEG |
+|:---:|:---:|
+| ![Original underwater photo with blue-green color cast](media/before.jpg) | ![TGCC-corrected underwater photo with restored color and contrast](media/after.jpg) |
+
 ## Download
 
 Download the newest version from the
